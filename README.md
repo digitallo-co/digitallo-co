@@ -1,16 +1,35 @@
-## Hi there 👋
+# Digitallo
 
-<!--
-**digitallo-co/digitallo-co** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free online calculators and unit converters. Fast, simple and no sign-up needed.
 
-Here are some ideas to get you started:
+Website: https://digitallo.co
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Popular converters
+
+[CM to Feet](https://digitallo.co/convert/length/cm-to-feet)
+
+[KG to Pounds](https://digitallo.co/convert/weight/kg-to-pound)
+
+[Celsius to Fahrenheit](https://digitallo.co/convert/temperature/celsius-to-fahrenheit)
+
+[Gallons to Fluid Ounces](https://digitallo.co/convert/volume/gallon-to-floz)
+
+[Miles to Kilometers](https://digitallo.co/convert/length/mile-to-km)
+
+## Quick-answer guides
+
+[How many ounces in a gallon](https://digitallo.co/blog/how-many-ounces-in-a-gallon)
+
+[180 cm in feet](https://digitallo.co/blog/180-cm-in-feet)
+
+[70 kg in pounds](https://digitallo.co/blog/70-kg-in-pounds)
+
+[180 C in F (oven chart)](https://digitallo.co/blog/180-c-in-f)
+
+[How many square feet in an acre](https://digitallo.co/blog/how-many-square-feet-in-an-acre)
+
+[All guides](https://digitallo.co/blog)
+
+## About
+
+Digitallo covers length, weight, temperature, volume, area and time conversions, with clear charts and FAQs for every answer.
